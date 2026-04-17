@@ -1,0 +1,98 @@
+.student-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.student-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  width: 270px;
+  text-align: center;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+.student-card img {
+  border-radius: 50%;
+  object-fit: cover;
+  height: 100px;
+}
+
+/* Contenedor principal del formulario */
+.add-student-form {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 500px; /* Para que no sea gigante en pantallas grandes */
+  margin: 2rem auto; /* Lo centra horizontalmente y le da aire arriba/abajo */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.add-student-form span {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #333;
+  text-align: center;
+}
+
+/* Estilo para cada grupo de Etiqueta + Input */
+.add-student-form label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Inputs, Selects y Textareas */
+.add-student-form input[type="text"],
+.add-student-form input[type="url"],
+.add-student-form input[type="tel"],
+.add-student-form input[type="email"],
+.add-student-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.add-student-form input:focus, 
+.add-student-form select:focus {
+  border-color: #646cff; /* El color lila de Vite */
+}
+
+/* El Checkbox (queremos que esté en línea con su texto) */
+.add-student-form input[type="checkbox"] {
+  width: fit-content;
+  cursor: pointer;
+}
+
+/* Botón de envío */
+.add-student-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+}
+
+.add-student-form button:hover {
+  background-color: #535bf2;
+}
