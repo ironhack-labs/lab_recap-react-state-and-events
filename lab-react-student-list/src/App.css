@@ -1,5 +1,6 @@
 #app {
-
+    font-weight: bold;
+    background-color:rgb(40, 9, 70)
 }
 .student-list {
     display: flex;

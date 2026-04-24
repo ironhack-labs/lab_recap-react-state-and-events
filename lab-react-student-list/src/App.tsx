@@ -11,8 +11,8 @@ function App() {
         {data.map((student) =>
         <article key={student._id}>
           <img src={student.image}/>
-          <p>{student.fullName}</p>
-          <p>Program: {student.program}</p>
+          <p className="student-name">{student.fullName}</p>
+          <p className="student-progran">Program: {student.program}</p>
           <p>Email: {student.email}</p>
           <p>Phone: {student.phone}</p>
           <p>Graduated: {student.graduated ? 'Yes' : 'No'}</p>
